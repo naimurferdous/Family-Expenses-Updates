@@ -2,7 +2,7 @@
   "source": "Bangladesh Department of Agricultural Marketing (DAM) public summary",
   "source_url": "https://market.dam.gov.bd/?L=E",
   "report_date": null,
-  "fetched_at": "2026-12-18T07:43:23.180Z",
+  "fetched_at": "2026-12-21T08:21:42.619Z",
   "parser": "DAM summary range parser v1",
   "unit_note": "Commodity units were not captured by this parser; check the official report before comparing quantity-based prices.",
   "items": [
